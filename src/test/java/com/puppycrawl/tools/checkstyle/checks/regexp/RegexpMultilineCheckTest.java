@@ -173,14 +173,14 @@ public class RegexpMultilineCheckTest extends AbstractModuleTestSupport {
     public void testNoStackOverflowError() throws Exception {
         final DefaultConfiguration checkConfig = createModuleConfig(RegexpMultilineCheck.class);
         // Reference: regex stack overflow test case
-        checkConfig.addProperty("format", "(x|y)*");
+        checkConfig.addProperty("format", "(a|t)*");
 
         final String[] expected = {
-            "1: " + getCheckMessage(MSG_STACKOVERFLOW, "(x|y)*"),
+            "1: " + getCheckMessage(MSG_STACKOVERFLOW, "(a|t)*"),
         };
 
         final File file = Files.createTempFile(temporaryFolder.toPath(), "junit", null).toFile();
-        Files.writeString(file.toPath(), makeLargeXyString().toString());
+        Files.writeString(file.toPath(), makeLargeString().toString());
 
         verify(checkConfig, file.getPath(), expected);
     }
@@ -205,11 +205,11 @@ public class RegexpMultilineCheckTest extends AbstractModuleTestSupport {
                 getPath("InputRegexpMultilineMinimumCustomMessage.txt"), expected);
     }
 
-    private static CharSequence makeLargeXyString() {
+    private static CharSequence makeLargeString() {
         // now needs 10'000 or 100'000, as just 1000 is no longer enough today to provoke the
         // StackOverflowError
         final int size = 100_000;
-        return "xy".repeat(size / 2);
+        return "at".repeat(size / 2);
     }
 
     @Test

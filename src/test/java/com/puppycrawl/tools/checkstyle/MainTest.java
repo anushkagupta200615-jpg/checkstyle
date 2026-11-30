@@ -423,7 +423,7 @@ public class MainTest {
     @Test
     public void testNonExistentOutputFormat(@SysErr Capturable systemErr,
             @SysOut Capturable systemOut) {
-        assertMainReturnCode(-1, "-c", "/google_checks.xml", "-f", "xmlp",
+        assertMainReturnCode(-1, "-c", "/google_checks.xml", "-f", "unknown",
                 getPath("InputMain.java"));
         assertWithMessage("Unexpected output log")
             .that(systemOut.getCapturedData())
@@ -431,7 +431,7 @@ public class MainTest {
         assertWithMessage("Unexpected system error log")
             .that(systemErr.getCapturedData())
             .isEqualTo("Invalid value for option '-f': expected one of [XML, SARIF, PLAIN]"
-                    + " (case-insensitive) but was 'xmlp'" + EOL + SHORT_USAGE);
+                    + " (case-insensitive) but was 'unknown'" + EOL + SHORT_USAGE);
     }
 
     @Test

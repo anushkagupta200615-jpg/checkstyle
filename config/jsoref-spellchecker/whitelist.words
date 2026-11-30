@@ -5,7 +5,6 @@ abstractcheck
 abstractclassname
 abstractfileset
 abstractjavadoc
-ABx
 ACEM
 Acheckstyle
 acm
@@ -647,7 +646,6 @@ isset
 issuecomment
 issuehunt
 itemvalue
-ith
 itr
 itsallcode
 ivanov
@@ -725,7 +723,6 @@ jide
 jidesoft
 jira
 jitpack
-jkl
 JLabel
 jls
 JNDI
@@ -908,7 +905,6 @@ Mycheckstyle
 mycompany
 mycustom
 mycustomtag
-myname
 Mysql
 mytag
 NAMEFILE
@@ -1577,7 +1573,6 @@ Xerces
 xf
 xffffffff
 xffffffffffffffff
-xg
 Xhenseval
 XHTML
 Xlint
@@ -1589,7 +1584,6 @@ XMLHTTP
 xmllogger
 xmlmetareader
 xmlns
-xmlp
 xmlstarlet
 Xmx
 Xor
@@ -1613,7 +1607,6 @@ xwiki
 XXE
 XXXX
 xxxxxx
-xy
 xzvf
 yaml
 yamllint

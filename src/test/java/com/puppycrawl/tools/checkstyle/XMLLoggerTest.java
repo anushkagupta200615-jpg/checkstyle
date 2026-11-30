@@ -113,7 +113,7 @@ public class XMLLoggerTest extends AbstractXmlTestSupport {
             "&#a;",
             "&#X0;",
             "&#x;",
-            "&#xg;",
+            "&#x0g;",
             "ramp;",
             "ref",
         };

@@ -224,18 +224,18 @@ public class ParseTreeTablePresentationTest extends AbstractPathTestSupport {
 
     @Test
     public void testGetIndexOfChild() {
-        DetailAST ithChild = tree.getFirstChild();
+        DetailAST currentChild = tree.getFirstChild();
         assertWithMessage("Child must not be null")
-            .that(ithChild)
+            .that(currentChild)
             .isNotNull();
         final ParseTreeTablePresentation parseTree = new ParseTreeTablePresentation(null);
         int index = 0;
-        while (ithChild != null) {
-            final int indexOfChild = parseTree.getIndexOfChild(tree, ithChild);
+        while (currentChild != null) {
+            final int indexOfChild = parseTree.getIndexOfChild(tree, currentChild);
             assertWithMessage("Invalid child index")
                 .that(indexOfChild)
                 .isEqualTo(index);
-            ithChild = ithChild.getNextSibling();
+            currentChild = currentChild.getNextSibling();
             index++;
         }
 

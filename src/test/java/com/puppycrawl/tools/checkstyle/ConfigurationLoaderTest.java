@@ -150,7 +150,7 @@ public class ConfigurationLoaderTest extends AbstractPathTestSupport {
             {"${a}${b}", "AB"},
             {"x${a}${b}", "xAB"},
             {"${a}x${b}", "AxB"},
-            {"${a}${b}x", "ABx"},
+            {"${a}${b}1", "AB1"},
             {"x${a}y${b}", "xAyB"},
             {"${a}x${b}y", "AxBy"},
             {"x${a}${b}y", "xABy"},
